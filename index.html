@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Abhirup Developer Portfolio</title>
+    <link rel="stylesheet" href="style.css" />
+
+    <!-- Google Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+
+  <body>
+    <!-- HEADER -->
+    <header>
+      <nav>
+        <div class="left">Abhirup's Portfolio</div>
+        <div class="right">
+          <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </div>
+        <div class="menu-toggle">☰</div>
+      </nav>
+    </header>
+
+    <!-- MAIN -->
+    <main>
+      <!-- HERO SECTION -->
+      <section class="firstSection" id="home">
+        <div class="leftSection">
+          Hi, My name is <span class="purple">Abhirup Haith</span>
+          <div>I am a Passionate</div>
+          <span id="element"></span>
+
+          <div class="buttons">
+            <a href="#projects" class="btn">View Projects</a>
+            <a href="#contact" class="btn outline">Contact Me</a>
+          </div>
+        </div>
+
+        <div class="rightSection">
+          <img src="Developer.webp" alt="Developer Image" />
+        </div>
+      </section>
+
+      <!-- ABOUT -->
+      <section id="about" class="section">
+        <h2>About Me</h2>
+        <p>
+          I am a passionate Frontend Developer specializing in React.js,
+          building modern, responsive, and high-performance web applications. I
+          love creating clean UI, smooth user experiences, and scalable code.
+        </p>
+      </section>
+
+      <!-- PROJECTS -->
+      <section id="projects" class="section">
+        <h2>Projects</h2>
+        <div class="projects-grid">
+          <div class="project-card">
+            <h3>E-commerce App</h3>
+            <p>React + Redux Toolkit shopping app</p>
+            <a
+              href="https://github.com/Abhirup2003-bot/Ecommerce_Website"
+              target="_blank"
+              >View</a
+            >
+          </div>
+
+          <div class="project-card">
+            <h3>Portfolio Website</h3>
+            <p>Personal responsive portfolio</p>
+            <a href="#" target="_blank">View</a>
+          </div>
+
+          <div class="project-card">
+            <h3>Todo App</h3>
+            <p>Using HTML,CSS,JavaScript</p>
+            <a href="" target="_blank">View</a>
+          </div>
+        </div>
+      </section>
+
+      <!-- SKILLS -->
+      <section id="skills" class="section">
+        <h2>Skills</h2>
+        <div class="skills-grid">
+          <div>HTML</div>
+          <div>CSS</div>
+          <div>JavaScript</div>
+          <div>React</div>
+          <div>Redux</div>
+          <div>Tailwind</div>
+        </div>
+      </section>
+
+      <!-- CONTACT -->
+      <section id="contact" class="section">
+        <h2>Contact Me</h2>
+
+        <form id="contactForm">
+          <input type="text" placeholder="Your Name" required />
+          <input type="email" placeholder="Your Email" required />
+          <textarea placeholder="Your Message" required></textarea>
+          <button type="submit">Send Message</button>
+        </form>
+
+        <p id="formMessage"></p>
+
+        <div class="socials">
+          <a href="https://www.linkedin.com/in/abhirup-haith/" target="_blank"
+            >LinkedIn</a
+          >
+          <a href="https://github.com/Abhirup2003-bot" target="_blank"
+            >GitHub</a
+          >
+        </div>
+      </section>
+    </main>
+
+    <!-- Typed.js -->
+    <script src="https://unpkg.com/typed.js@2.1.0/dist/typed.umd.js"></script>
+
+    <script>
+      var typed = new Typed("#element", {
+        strings: ["Software Developer", "MERN Stack Developer"],
+        typeSpeed: 50,
+        loop: true,
+      });
+
+      // Contact Form
+      const form = document.getElementById("contactForm");
+      const message = document.getElementById("formMessage");
+
+      form.addEventListener("submit", function (e) {
+        e.preventDefault();
+        message.innerText = "✅ Message sent successfully!";
+        form.reset();
+      });
+
+      // Mobile Menu Toggle
+      const toggle = document.querySelector(".menu-toggle");
+      const navList = document.querySelector("nav ul");
+
+      toggle.addEventListener("click", () => {
+        navList.classList.toggle("active");
+      });
+    </script>
+  </body>
+</html>
